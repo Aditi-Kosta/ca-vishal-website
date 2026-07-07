@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  /* Ink — headlines, dark surfaces */
+  --color-ink-950: #0b1220;
+  --color-ink-900: #111a2e;
+  --color-ink-700: #2a3655;
+
+  /* Accent — emerald, CTAs and highlights */
+  --color-accent-50: #eaf7f1;
+  --color-accent-600: #0e9f6e;
+  --color-accent-700: #0a7d57;
+
+  /* Warm neutrals */
+  --color-cream-50: #faf9f6;
+  --color-cream-100: #f3f1ec;
+  --color-line: #e7e4dd;
+  --color-gold: #c9a227;
+
+  /* Body text */
+  --color-body: #4b5563;
+  --color-mute: #94a3b8;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+
+  --shadow-xs: 0 1px 2px rgb(11 18 32 / 0.05);
+  --shadow-md: 0 4px 16px rgb(11 18 32 / 0.08);
+  --shadow-xl: 0 12px 40px rgb(11 18 32 / 0.12);
+
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+}
+
+@utility container-site {
+  margin-inline: auto;
+  max-width: var(--container-6xl);
+  padding-inline: --spacing(5);
+
+  @media (width >= theme(--breakpoint-sm)) {
+    padding-inline: --spacing(6);
+  }
+}
+
+body {
+  background: var(--color-cream-50);
+  color: var(--color-body);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-accent-600);
+  color: #fff;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
