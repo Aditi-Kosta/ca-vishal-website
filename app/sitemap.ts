@@ -16,10 +16,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: 0.9,
   }));
+  const tools = ["/tools/hra-calculator"].map((path) => ({
+    url: `${base}${path}`,
+    changeFrequency: "yearly" as const,
+    priority: 0.6,
+  }));
   const legal = ["/privacy-policy", "/disclaimer"].map((path) => ({
     url: `${base}${path}`,
     changeFrequency: "yearly" as const,
     priority: 0.2,
   }));
-  return [...staticPages, ...servicePages, ...legal];
+  return [...staticPages, ...servicePages, ...tools, ...legal];
 }

@@ -12,6 +12,7 @@ import { ScrollTrigger } from "@/lib/gsap";
 
 const links = [
   { href: "/about", label: "About" },
+  { href: "/tools/hra-calculator", label: "Tools" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -176,7 +177,7 @@ export function Navbar() {
               ))}
             </div>
             <div className="mt-6 space-y-1 border-t border-line pt-6">
-              {[{ href: "/services", label: "All services" }, ...links].map(
+              {[{ href: "/services", label: "All services" }, { href: "/about", label: "About" }, { href: "/tools/hra-calculator", label: "Tools" }, { href: "/contact", label: "Contact" }].map(
                 (l) => (
                   <Link
                     key={l.href}

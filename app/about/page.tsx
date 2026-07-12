@@ -4,9 +4,15 @@ import { SectionHeading } from "@/components/shared/section-heading";
 import { CtaBand } from "@/components/shared/cta-band";
 
 export const metadata: Metadata = {
-  title: "About",
+  title: "About — CA Vishal",
   description:
     "The person behind the practice — CA Vishal's story, credentials, and how he works with clients.",
+  openGraph: {
+    title: "About CA Vishal — Chartered Accountant",
+    description:
+      "The person behind the practice — CA Vishal's story, credentials, and how he works with clients.",
+    type: "profile",
+  },
 };
 
 const timeline = [

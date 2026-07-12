@@ -19,9 +19,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const service = getService(slug);
   if (!service) return {};
+  const title = `${service.name} — CA Vishal`;
+  const description = `${service.promise} ${service.hero.intro}`.slice(0, 160);
   return {
-    title: service.name,
-    description: `${service.promise} ${service.hero.intro}`,
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      type: "website",
+      url: `${siteConfig.url}/services/${slug}`,
+    },
   };
 }
 

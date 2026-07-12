@@ -55,6 +55,8 @@ export function FloatingActions() {
 
       {/* Mobile action bar */}
       <div
+        role="region"
+        aria-label="Contact actions"
         className={cn(
           "fixed inset-x-0 bottom-0 z-40 grid grid-cols-[1fr_auto] gap-2 border-t border-line bg-cream-50/95 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md transition-transform duration-300 md:hidden",
           visible ? "translate-y-0" : "translate-y-full"

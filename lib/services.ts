@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { Calculator, Building2, ShieldCheck, TrendingUp } from "lucide-react";
+import { Calculator, Building2, ShieldCheck, TrendingUp, BookOpen } from "lucide-react";
 
 export type Service = {
   slug: string;
@@ -335,6 +335,91 @@ export const services: Service[] = [
     cta: {
       title: "Plan this year's taxes while they can still be planned.",
       subtitle: "The best time was April. The second-best time is this week.",
+    },
+  },
+  {
+    slug: "bookkeeping",
+    name: "Accounting & Bookkeeping",
+    icon: BookOpen,
+    promise:
+      "Clean books, month after month — so your numbers are always ready when you need them.",
+    cardBullets: [
+      "Monthly bookkeeping & bank reconciliation",
+      "P&L, balance sheet & MIS reports",
+      "Payroll processing & salary slips",
+    ],
+    audience: "business",
+    hero: {
+      h1: "Books that are always up to date.",
+      intro:
+        "Messy books create bad decisions, missed deductions, and audit stress. I handle your day-to-day accounting so your numbers are clean, current, and useful — not just a year-end scramble.",
+      prefill: "Hi Vishal, I need help with accounting and bookkeeping for my business.",
+    },
+    whoFor: [
+      "You\'re running a business but your books are months behind and nobody really knows the numbers",
+      "You do your own accounting in a spreadsheet and it\'s getting out of hand",
+      "Your accountant hands you a P&L once a year and you have no idea what happened in between",
+      "You\'re growing and need proper monthly MIS reports before making hiring or expansion decisions",
+      "You want payroll handled correctly — slips, PF, ESI, and professional tax sorted every month",
+      "Your books need clean-up before an audit, fundraise, or loan application",
+    ],
+    included: [
+      "Monthly bookkeeping in Tally / cloud accounting software",
+      "Bank, cash & credit card reconciliation",
+      "Accounts payable & receivable tracking",
+      "Monthly P&L, balance sheet & cash-flow statement",
+      "MIS report — actual vs budget, key ratios",
+      "Payroll processing with salary slips & statutory deductions (PF, ESI, PT)",
+      "TDS deduction & deposit tracking",
+      "Year-end books finalization ready for audit or ITR",
+    ],
+    process: [
+      {
+        title: "Understand your business",
+        body: "A quick call to understand your transactions, software preferences, and what reports you actually need. Setup takes one week.",
+      },
+      {
+        title: "Monthly close, every month",
+        body: "You share bank statements and bills — I reconcile, categorize, and close the books by the 10th of each month without chasing you.",
+      },
+      {
+        title: "Reports you can read",
+        body: "A concise MIS each month: revenue, expenses, cash position, and anything that needs your attention — in plain language, not accounting jargon.",
+      },
+      {
+        title: "Always audit-ready",
+        body: "Because the books are current and reconciled monthly, there is no year-end scramble. Auditors, investors, and banks get what they need the same week they ask.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need to switch accounting software?",
+        a: "Not necessarily. I work with Tally, Zoho Books, QuickBooks, and plain bank-statement reconciliation. If you have no system yet, I\'ll recommend what suits your transaction volume and budget.",
+      },
+      {
+        q: "How do I share documents with you each month?",
+        a: "WhatsApp or email — bank statements, bills, and any purchase invoices. Most clients share a folder link once and just drop files in. No office visits needed.",
+      },
+      {
+        q: "Can you clean up books that are already a mess?",
+        a: "Yes — catch-up bookkeeping is a regular engagement. I\'ll tell you upfront how far back the clean-up goes and what it will take, before we start.",
+      },
+      {
+        q: "Is payroll included?",
+        a: "It can be. Payroll processing — salary computation, slips, PF/ESI/PT deposits and returns — can be added to any bookkeeping engagement based on your headcount.",
+      },
+      {
+        q: "How is this different from hiring an in-house accountant?",
+        a: "No fixed salary, no leave, no replacement when they quit. You get consistent work at a fraction of the cost, plus a CA reviewing everything — which a junior in-house accountant cannot offer.",
+      },
+      {
+        q: "Will you also handle my GST returns?",
+        a: "Bookkeeping and GST compliance work naturally together — the same data feeds both. Most clients take both services together, and the pricing reflects that.",
+      },
+    ],
+    cta: {
+      title: "Stop flying blind on your own numbers.",
+      subtitle: "Clean books take one setup call. The chaos of not having them costs far more.",
     },
   },
 ];

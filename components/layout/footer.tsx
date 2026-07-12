@@ -5,7 +5,7 @@ import { services } from "@/lib/services";
 export function Footer() {
   return (
     <footer className="bg-ink-950 text-slate-400">
-      <div className="container-site grid gap-10 py-16 md:grid-cols-4">
+      <div className="container-site grid gap-10 py-16 md:grid-cols-5">
         <div className="md:col-span-1">
           <p className="font-display text-xl font-semibold text-white">
             {siteConfig.name}
@@ -57,6 +57,20 @@ export function Footer() {
                 className="transition-colors hover:text-white"
               >
                 Contact
+              </Link>
+            </li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Tools">
+          <p className="text-sm font-semibold text-white">Tools</p>
+          <ul className="mt-4 space-y-2.5 text-sm">
+            <li>
+              <Link
+                href="/tools/hra-calculator"
+                className="transition-colors hover:text-white"
+              >
+                HRA Calculator
               </Link>
             </li>
           </ul>

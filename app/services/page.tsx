@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
@@ -5,19 +6,30 @@ import { services } from "@/lib/services";
 import { WhatsAppButton } from "@/components/shared/whatsapp-button";
 import { CtaBand } from "@/components/shared/cta-band";
 import type { Service } from "@/lib/services";
+import { HashScroll } from "@/components/shared/hash-scroll";
+
 
 export const metadata: Metadata = {
-  title: "Services — Tax, GST, Company Setup, Audit & Advisory",
+  title: "Services — Tax, GST, Company Setup, Audit & Advisory | CA Vishal",
   description:
     "Chartered Accountant services for businesses and individuals: GST and income tax compliance, company and LLP setup, statutory audit, and tax planning.",
+  openGraph: {
+    title: "CA Vishal — Services",
+    description:
+      "GST, income tax, company setup, audit, and tax planning — for businesses and individuals.",
+    type: "website",
+  },
 };
 
 const businessServices = services.filter((s) => s.audience !== "personal");
 const personalServices = services.filter((s) => s.audience !== "business");
 
+
 export default function ServicesPage() {
+  
   return (
     <>
+      <HashScroll />
       <section className="pb-14 pt-36 sm:pt-44">
         <div className="container-site">
           <p
@@ -141,7 +153,7 @@ function ServiceGroup({
                 <span className="mt-4 flex flex-wrap gap-x-5 gap-y-1.5 text-sm">
                   {service.cardBullets.map((b) => (
                     <span key={b} className="flex items-center gap-1.5">
-                      <Check className="size-3.5 text-accent-600" />
+                      <Check aria-hidden="true" className="size-3.5 text-accent-600" />
                       {b}
                     </span>
                   ))}

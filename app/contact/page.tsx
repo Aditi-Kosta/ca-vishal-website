@@ -7,9 +7,15 @@ import { EnquiryForm } from "@/components/shared/enquiry-form";
 import { FaqAccordion } from "@/components/shared/faq-accordion";
 
 export const metadata: Metadata = {
-  title: "Contact",
+  title: "Contact — CA Vishal",
   description:
     "Reach CA Vishal on WhatsApp, phone, or email — or send an enquiry and get a reply within one business day.",
+  openGraph: {
+    title: "Contact CA Vishal",
+    description:
+      "Reach CA Vishal on WhatsApp, phone, or email — or send an enquiry and get a reply within one business day.",
+    type: "website",
+  },
 };
 
 const faqs = [

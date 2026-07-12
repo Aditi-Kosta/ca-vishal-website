@@ -1,8 +1,24 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Store, UserRound, Check } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
 import { services } from "@/lib/services";
 import { WhatsAppButton } from "@/components/shared/whatsapp-button";
+
+export const metadata: Metadata = {
+  title: `${siteConfig.name} — Chartered Accountant | Tax, GST, Audit & Advisory`,
+  description:
+    "Chartered Accountant for businesses and individuals — GST and income tax filing, company setup, audit, and tax planning. Clear answers, deadlines handled personally.",
+  openGraph: {
+    title: `${siteConfig.name} — Chartered Accountant`,
+    description:
+      "GST, income tax, company setup, audit, and tax planning — handled personally.",
+    url: siteConfig.url,
+    siteName: siteConfig.name,
+    locale: "en_IN",
+    type: "website",
+  },
+};
 import { SectionHeading } from "@/components/shared/section-heading";
 import { ProcessSteps } from "@/components/shared/process-steps";
 import { CtaBand } from "@/components/shared/cta-band";

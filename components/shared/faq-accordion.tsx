@@ -8,6 +8,7 @@ export function FaqAccordion({ items }: { items: { q: string; a: string }[] }) {
     <Accordion.Root
       type="single"
       collapsible
+      aria-label="Frequently asked questions"
       className="rounded-2xl bg-cream-100 p-2 sm:p-3"
     >
       {items.map((item, i) => (
