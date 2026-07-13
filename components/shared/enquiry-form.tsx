@@ -15,15 +15,15 @@ const fieldClasses =
 function validateName(v: string) {
   if (!v) return "Name is required.";
   if (v.length < 2) return "Name must be at least 2 characters.";
-  if (!/^[a-zA-Z\s'.()-]+$/.test(v))
-    return "Name should only contain letters, spaces, or punctuation like apostrophes and hyphens.";
+  if (!/^[a-zA-Z\s'.]+$/.test(v))
+    return "Name should only contain letters,spaces.";
   return "";
 }
 
 function validatePhone(v: string) {
   if (!v) return "Phone number is required.";
-  if (!/^[+\d][\d\s\-()]{7,15}$/.test(v))
-    return "Enter a valid Indian mobile number, e.g. 98765 43210.";
+  const digits = v.replace(/\D/g, "");
+  if (digits.length !== 10) return "Enter a valid 10-digit mobile number.";
   return "";
 }
 
